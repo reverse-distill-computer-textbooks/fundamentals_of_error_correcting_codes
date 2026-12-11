@@ -1,0 +1,87 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "Chapter 1. Linear codes from first principles",
+    "part": "Foundations and bounds"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "Chapter 2. How large can a code be?",
+    "part": "Foundations and bounds"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "Chapter 3. Arithmetic in finite fields",
+    "part": "Foundations and bounds"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "Chapter 4. Block codes preserved by rotation",
+    "part": "Algebraic codes"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "Chapter 5. Algebraic block codes and how to decode them",
+    "part": "Algebraic codes"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "Chapter 6. Splitting cyclic spectra into paired codes",
+    "part": "Algebraic codes"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "Chapter 7. Using code spectra to count and constrain",
+    "part": "Algebraic codes"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "Chapter 8. Balanced incidence patterns and their codes",
+    "part": "Algebraic codes"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "Chapter 9. What self-duality forces and how to classify it",
+    "part": "Structure and advanced constructions"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "Chapter 10. Golay, hexacode, symmetry and lattice constructions",
+    "part": "Structure and advanced constructions"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "Chapter 11. How far the worst received word is from the code",
+    "part": "Structure and advanced constructions"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "Chapter 12. Quaternary modules and their binary images",
+    "part": "Structure and advanced constructions"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "Chapter 13. Geometry as a source of evaluation codes",
+    "part": "Structure and advanced constructions"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "Chapter 14. Encoders with memory and sequence decoding",
+    "part": "Decoders with memory"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "Chapter 15. Keeping reliability through decoding",
+    "part": "Decoders with memory"
+  },
+  {
+    "file": "chapters/back-matter.md",
+    "title": "Back matter. Finding source results and notation",
+    "part": "Back matter"
+  }
+]

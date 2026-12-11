@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 211" role="img" aria-labelledby="t d">
+<title id="t">Two different decoding contracts</title><desc id="d">A received bit word maps to one correction mask through its syndrome. Soft observations produce updated posterior evidence through a factor.</desc>
+<rect width="720" height="211" rx="14" fill="#eaf5fb"/>
+<g font-family="system-ui,sans-serif" font-size="20" fill="#16334c"><text x="25" y="38" font-weight="bold">Keep the observation model visible</text>
+<text x="26" y="90">Received bits</text><text x="230" y="90">→ syndrome →</text><text x="480" y="90">Correction mask</text>
+<text x="26" y="140">Soft LLRs</text><text x="230" y="140">→ parity factor →</text><text x="480" y="140">Posterior LLRs</text>
+<text x="26" y="181" font-size="14">Distance proves a radius. Likelihood describes the evidence in this observation.</text></g></svg>
